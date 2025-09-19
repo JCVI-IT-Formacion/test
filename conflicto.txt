@@ -1,1 +1,1 @@
-conflicto en remoto (GitHub)
+Resuelto conflicto en conflicto.txt
